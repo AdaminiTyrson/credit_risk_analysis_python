@@ -1,111 +1,81 @@
 # Credit Risk Analysis in Python
 
-A beginner-friendly portfolio project focused on **credit risk analysis** using a **synthetic dataset**.
+This project demonstrates a simple credit risk analysis workflow using Python.  
+The goal is to explore a dataset, identify patterns related to default risk, and present findings in a clear and interpretable way.
 
-The goal of this project is to show:
-- data loading and validation
-- exploratory data analysis
-- simple risk segmentation
-- visualisation of findings
-- interpretation of results in business language
+---
 
-This project is suitable as a **GitHub portfolio project** for junior data analyst / junior risk analyst roles.
+## Project Overview
 
-## Project structure
+The project simulates a basic real-world scenario in risk analytics:
+- working with structured financial data  
+- validating data quality  
+- exploring relationships between variables  
+- creating a simple risk segmentation  
+- interpreting results from a business perspective  
 
-```text
-credit-risk-analysis-python/
-│
-├── data/
-│   └── credit_risk_synthetic.csv
-├── outputs/
-│   ├── age_distribution.png
-│   ├── default_rate_by_income_group.png
-│   ├── default_rate_by_loan_type.png
-│   └── risk_score_distribution.png
-├── src/
-│   ├── generate_dataset.py
-│   └── analyze_risk.py
-├── requirements.txt
-└── README.md
-```
+The dataset is synthetic, created for learning and portfolio purposes.
 
-## Dataset
+---
 
-The dataset is **synthetic**, which means it was generated for demonstration purposes.  
-It contains simplified information often connected with credit risk analysis:
+## Project Structure
 
-- `customer_id`
-- `age`
-- `monthly_income`
-- `loan_amount`
-- `loan_term_months`
-- `existing_loans`
-- `late_payments_last_12m`
-- `credit_utilization`
-- `employment_years`
-- `savings_balance`
-- `loan_purpose`
-- `defaulted`
+.
+├── generate_dataset.py          
+├── analyze_risk.py              
+├── credit_risk_synthetic.csv    
+├── requirements.txt             
+├── default_rate_by_income_group.png
+├── default_rate_by_loan_type.png
+├── risk_score_distribution.png
+├── age_distribution.png
 
-## Project goal
+---
 
-The main goal is to explore which customer segments look riskier and how selected variables relate to default risk.
+## Tools & Technologies
 
-## What the analysis does
+- Python  
+- pandas  
+- numpy  
+- matplotlib  
 
-1. Loads the dataset
-2. Checks shape, columns and missing values
-3. Creates summary statistics
-4. Creates income groups
-5. Builds a simple **rule-based risk score**
-6. Calculates default rates across selected segments
-7. Saves charts into the `outputs/` folder
-8. Prints a final interpretation
+---
 
-## Tools used
+## Steps Performed
 
-- Python
-- pandas
-- matplotlib
+1. Data Generation  
+2. Data Validation  
+3. Exploratory Data Analysis  
+4. Risk Scoring  
+5. Visualization  
 
-## How to run
+---
 
-### 1. Install dependencies
-```bash
+## Key Findings
+
+- Lower-income groups show higher default rates  
+- Late payments and high credit utilization strongly correlate with risk  
+- Some loan purposes appear riskier than others  
+- The rule-based scoring model provides a simple but interpretable segmentation  
+
+---
+
+## Business Interpretation
+
+This project demonstrates how data can be used to identify risk segments and support decision-making.
+
+---
+
+## How to Run
+
 pip install -r requirements.txt
-```
+python generate_dataset.py
+python analyze_risk.py
 
-### 2. Generate the dataset
-```bash
-python src/generate_dataset.py
-```
+---
 
-### 3. Run the analysis
-```bash
-python src/analyze_risk.py
-```
+## About Me
 
-## Example insights
+This project is part of my journey into data analytics.
+GitHub: https://github.com/AdaminiTyrson
 
-This analysis typically shows that higher default risk is associated with:
-- lower income
-- more late payments
-- higher credit utilization
-- lower savings
-- debt consolidation / consumer loan purposes
-
-## What I learned
-
-- how to structure a small analysis project
-- how to clean and validate data
-- how to create useful business-oriented charts
-- how to translate technical findings into simple conclusions
-
-## Why this project is useful in a portfolio
-
-It demonstrates:
-- analytical thinking
-- practical Python data work
-- business interpretation
-- ability to explain results clearly
